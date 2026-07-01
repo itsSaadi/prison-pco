@@ -26,7 +26,7 @@ export default function Home() {
               <div className="flex flex-col sm:flex-row items-center h-full gap-[10px] sm:gap-[30px]">
                 <Link
                   href={
-                    "https://prisonpco.s3.ap-south-1.amazonaws.com/app-release+(1).apk"
+                    "https://github.com/itsSaadi/prison-pco/releases/download/v1.0.0/basee.apk"
                   }
                   className="text-white sm:text-[14px] text-[12px] font-medium border h-full border-white bg-heroButton rounded-[15px] px-[20px] py-[13px] flex items-center justify-center gap-[10px]"
                 >
